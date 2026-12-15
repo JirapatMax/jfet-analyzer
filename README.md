@@ -38,6 +38,11 @@ jfet-analyzer/
     └── transfer_curve.png
 ```
 
+## กราฟ Transfer Curve (ผลลัพธ์)
+กราฟถูกสร้างจากโมเดล Shockley (`IDSS=8 mA, VP=-4 V`) และบันทึกที่ `outputs/transfer_curve.png`
+
+![JFET Transfer Curve](outputs/transfer_curve.png)
+
 ## วิธีรัน
 
 ### 1) รันค่าเริ่มต้น (ตามตัวอย่างในใบงาน)
